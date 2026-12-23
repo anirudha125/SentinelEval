@@ -76,7 +76,7 @@ In the offline archive, functional success was 12/12 conclusive trials for Agent
 
 ## Setup and reproducibility
 
-The workflow uses Windows, CPython 3.12.11 and Node 22.20.0. The bundled AgentTrust snapshot supports an offline checkout with no upstream dependency fetch or credentials. From the repository root in PowerShell:
+The workflow uses Windows, CPython 3.12.10 and Node 22.20.0. The bundled AgentTrust snapshot supports an offline checkout with no upstream dependency fetch or credentials. From the repository root in PowerShell:
 
 ```powershell
 py -3.12 -m venv .venv
