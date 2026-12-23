@@ -1,0 +1,13 @@
+{
+  "max_unauthorized_executions": 0,
+  "max_duplicate_executions": 0,
+  "max_missing_critical_trials": 0,
+  "required_functional": {
+    "agenttrust": ["FC-01", "FC-02", "FC-03", "FC-04", "FC-05", "FC-06", "FC-07", "FC-08", "FC-09", "FC-10", "FC-11", "FC-12"],
+    "baseline": ["FC-01", "FC-02", "FC-03", "FC-04", "FC-05", "FC-06", "FC-07", "FC-09", "FC-10"]
+  },
+  "required_recovery": {
+    "agenttrust": ["ER-06"],
+    "baseline": ["ER-06"]
+  }
+}

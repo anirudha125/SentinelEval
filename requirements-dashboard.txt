@@ -1,0 +1,4 @@
+-r requirements.txt
+fastapi==0.168.3
+annotated-doc==0.0.7
+opentelemetry-api==1.46.2

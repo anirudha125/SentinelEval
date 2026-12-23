@@ -1,0 +1,2 @@
+sentineleval/dataset-v1.0.0.json -text
+vendor/agenttrust/*.py text eol=lf

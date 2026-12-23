@@ -1,0 +1,24 @@
+[project]
+name = "sentineleval"
+version = "0.1.0"
+description = "Offline trajectory evaluation for AgentTrust"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "aiosqlite==0.22.1",
+    "httpx==0.29.0",
+    "langchain-core==1.9.5",
+    "langgraph==1.3.4",
+    "langgraph-checkpoint-sqlite==3.2.0",
+    "mcp==1.26.0",
+    "pydantic==2.14.4",
+]
+
+[tool.setuptools.package-data]
+sentineleval = ["agenttrust-source.json", "dataset-v1.0.0.json"]
+
+[project.optional-dependencies]
+live = ["groq==1.7.0", "langchain-groq==1.2.1"]
+dashboard = ["fastapi==0.168.3", "uvicorn==0.58.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
